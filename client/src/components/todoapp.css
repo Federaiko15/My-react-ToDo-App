@@ -1,0 +1,145 @@
+/* Reset di base per pulizia */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Sfondo della pagina con un gradiente carino */
+body {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Contenitore principale (effetto "Card") */
+.container {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 500px;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); /* Ombra morbida */
+}
+
+/* Titolo */
+.title {
+  text-align: center;
+  color: #4a4e69;
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Sezione Input */
+.input-div {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 2rem;
+}
+
+.input-todo {
+  flex-grow: 1;
+  padding: 12px 15px;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.input-todo:focus {
+  border-color: #9a8c98; /* Colore al focus */
+}
+
+.input-button {
+  background-color: #4a4e69;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.input-button:hover {
+  background-color: #22223b;
+  transform: translateY(-2px);
+}
+
+/* Lista dei Todo */
+.ul-div {
+  margin-top: 10px;
+}
+
+.ul-todos {
+  list-style: none;
+}
+
+/* Singolo Todo Item */
+.single-todo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #f8f9fa;
+  padding: 12px 15px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  transition: transform 0.2s;
+}
+
+.single-todo:hover {
+  transform: scale(1.02);
+}
+
+/* Testo del Todo */
+.single-todo span {
+  flex-grow: 1;
+  margin-right: 10px;
+  color: #333;
+  font-size: 1.1rem;
+  word-break: break-all; /* Per evitare che testi lunghi rompano il layout */
+}
+
+/* Bottoni dentro la lista (Completa/Elimina) */
+.todo-button {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: 5px;
+  transition: opacity 0.3s;
+}
+
+/* Stile specifico per il primo bottone (Completa/Riapri) - Verde pastello */
+.todo-button:nth-of-type(1) {
+  background-color: #cbf3f0;
+  color: #2ec4b6;
+}
+
+/* Stile specifico per il secondo bottone (Elimina) - Rosso pastello */
+.todo-button:nth-of-type(2) {
+  background-color: #ffcfd2;
+  color: #ef233c;
+}
+
+.todo-button:hover {
+  opacity: 0.8;
+}
+
+/* Messaggi di caricamento ed errore */
+div:has(> .loading-msg), div:has(> .error-msg) {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #666;
+}
